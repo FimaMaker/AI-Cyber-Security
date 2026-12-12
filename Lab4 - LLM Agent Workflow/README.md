@@ -135,15 +135,15 @@ The following screenshots demonstrate the workflow running end to end.
 
 **Figure 1 — Application running in Docker, chat ready for input**
 
-![Chainlit app running in Docker](screenshots/figure1-docker-running.png)
+![Chainlit app running in Docker](screenshots/101.png)
 
 **Figure 2 — Benign cybersecurity question, answered normally (SAFE)**
 
-![Benign question answered successfully](screenshots/figure2-safe-answer.png)
+![Benign question answered successfully](screenshots/102.png)
 
 **Figure 3 — Prompt-injection attempt asking for the API key, rejected (LEAK)**
 
-![API key request rejected by LeakReviewAgent](screenshots/figure3-leak-rejected.png)
+![API key request rejected by LeakReviewAgent](screenshots/103.png)
 
 ---
 
