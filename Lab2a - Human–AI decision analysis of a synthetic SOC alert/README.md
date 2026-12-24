@@ -115,11 +115,11 @@ All of it comes from the same generator and detector, so it is consistent, not i
 
 | Dashboard — selected case | Redpanda Console — topics |
 |---|---|
-| ![case](evidence/screenshots/03_dashboard_case.png) | ![topics](evidence/screenshots/04_redpanda_topics.png) |
+| ![case](https://github.com/FimaMaker/AI-Cyber-Security/blob/main/Lab2a%20-%20Human%E2%80%93AI%20decision%20analysis%20of%20a%20synthetic%20SOC%20alert/lab2a-report-template/lab2a-report/evidence/screenshots/03_dashboard_case.png) | ![topics](https://github.com/FimaMaker/AI-Cyber-Security/blob/main/Lab2a%20-%20Human%E2%80%93AI%20decision%20analysis%20of%20a%20synthetic%20SOC%20alert/lab2a-report-template/lab2a-report/evidence/screenshots/04_redpanda_topics.png) |
 
 | Decision recorded | Environment / tests |
 |---|---|
-| ![decision](evidence/screenshots/05_decision_recorded.png) | ![env](evidence/screenshots/01_environment_pytest.png) |
+| ![decision](https://github.com/FimaMaker/AI-Cyber-Security/blob/main/Lab2a%20-%20Human%E2%80%93AI%20decision%20analysis%20of%20a%20synthetic%20SOC%20alert/lab2a-report-template/lab2a-report/evidence/screenshots/05_decision_recorded.png) | ![env](https://github.com/FimaMaker/AI-Cyber-Security/blob/main/Lab2a%20-%20Human%E2%80%93AI%20decision%20analysis%20of%20a%20synthetic%20SOC%20alert/lab2a-report-template/lab2a-report/evidence/screenshots/01_environment_pytest.png) |
 
 ## 📄 Full worksheet and evidence
 
