@@ -21,12 +21,12 @@ We are cybersecurity students at **HIT — Holon Institute of Technology**, expl
 
 | Lab | Topic | Status |
 | :--- | :--- | :--- |
-| [📁 **Lab1**](./Lab1%20-%20MITRE%20ATT&CK%20Mapping) | MITRE ATT&CK Mapping | ✅ Completed |
-| [📁 **Lab1a**](./Lab1a%20-%20SOC%20Detection) | SOC Detection | ✅ Completed |
-| [📁 **Lab2**](./Lab2%20-%20Creating%20Data%20and%20Detecting) | Creating Data and Detecting | ✅ Completed |
-| [📁 **Lab2a**](./Lab2a%20-%20Human%E2%80%93AI%20decision%20analysis%20of%20a%20synthetic%20SOC%20alert) | Human-AI Decision Analysis of a Synthetic SOC Alert | ✅ Completed |
-| [📁 **Lab4**](./Lab4%20-%20LLM%20Agent%20Workflow) | LLM Agent Workflow | ✅ Completed |
-| [📁 **Lab5**](./lab5%20-%20Accelerated%20AI) | Accelerated AI: Event-Driven Pipeline with Kafka and Tracing | ✅ Completed |
+| [📁 **Lab1**](https://github.com/FimaMaker/AI-Cyber-Security/tree/main/Lab1%20-%20MITRE%20ATT%26CK%20Mapping) | MITRE ATT&CK Mapping | ✅ Completed |
+| [📁 **Lab1a**](https://github.com/FimaMaker/AI-Cyber-Security/tree/main/Lab1a%20-%20SOC%20Detection%20) | SOC Detection | ✅ Completed |
+| [📁 **Lab2**](https://github.com/FimaMaker/AI-Cyber-Security/tree/main/Lab2%20-%20Creating%20Data%20and%20Detecting) | Creating Data and Detecting | ✅ Completed |
+| [📁 **Lab2a**](https://github.com/FimaMaker/AI-Cyber-Security/tree/main/Lab2a%20-%20Human%E2%80%93AI%20decision%20analysis%20of%20a%20synthetic%20SOC%20alert) | Human-AI Decision Analysis of a Synthetic SOC Alert | ✅ Completed |
+| [📁 **Lab4**](https://github.com/FimaMaker/AI-Cyber-Security/tree/main/Lab4%20-%20LLM%20Agent%20Workflow) | LLM Agent Workflow | ✅ Completed |
+| [📁 **Lab5**](https://github.com/FimaMaker/AI-Cyber-Security/tree/main/lab5%20-%20Accelerated%20AI) | Accelerated AI: Event-Driven Pipeline with Kafka and Tracing | ✅ Completed |
 | 📁 **Final Project** | *Final Capstone Project* | 📅 Planned |
 
 ---
