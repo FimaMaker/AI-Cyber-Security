@@ -1,6 +1,11 @@
 # 🔒 AI & Cyber Security — Labs & Final Project
 
-We are students of **HIT — Holon Institute of Technology**. This is the central repository for our **AI & Cyber Security** course assignments.
+## **Can a machine spot an attack before a human does?**
+### That question runs through this repository.
+
+We are cybersecurity students at **HIT — Holon Institute of Technology**, exploring where AI meets security operations. Here you will find hands-on labs: mapping threats to **MITRE ATT&CK**, detecting anomalies, examining how humans and AI judge a SOC alert, building LLM agent workflows, and streaming security events through **Kafka** with tracing in **Jaeger**.
+
+🔍 *Pick a lab below and see how it works, from raw data to conclusions.*
 
 ---
 
