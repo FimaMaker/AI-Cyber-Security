@@ -9,7 +9,7 @@ We are students of **HIT — Holon Institute of Technology**. This is the centra
 | Name | Email |
 | :--- | :--- |
 | **Efim Karant** | Fimamaker@gmail.com |
-| **Daniel Pinhas** | geekdan1991@gmail.com |
+| **Daniel Pinhas** | Geekdan1991@gmail.com |
 
 ---
 
