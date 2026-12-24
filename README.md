@@ -31,6 +31,5 @@ We are cybersecurity students at **HIT — Holon Institute of Technology**, expl
 
 ---
 
-*Holon Institute of Technology (HIT) – Academic Year 2026*
 
 *Holon Institute of Technology (HIT) — Academic Year 2026*
