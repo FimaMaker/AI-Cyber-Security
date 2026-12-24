@@ -1,7 +1,6 @@
 # 🔒 AI & Cyber Security — Labs & Final Project
 
-## **Can a machine spot an attack before a human does?**
-### That question runs through this repository.
+## **Can a machine spot an attack before a human does?**<br> That question runs through this repository.
 
 We are cybersecurity students at **HIT — Holon Institute of Technology**, exploring where AI meets security operations. Here you will find hands-on labs: mapping threats to **MITRE ATT&CK**, detecting anomalies, examining how humans and AI judge a SOC alert, building LLM agent workflows, and streaming security events through **Kafka** with tracing in **Jaeger**.
 
